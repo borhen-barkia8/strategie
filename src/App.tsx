@@ -12,6 +12,7 @@ import { Header } from './components/Header';
 import { ProductImage } from './components/ProductImage';
 import { ProductPage } from './components/ProductPage';
 import { CartDrawer } from './components/CartDrawer';
+import { Logo } from './components/Logo';
 
 const CART_STORAGE_KEY = 'pulsetech_cart_v1';
 const ORDERS_STORAGE_KEY = 'pulsetech_orders_v1';
@@ -729,9 +730,10 @@ export default function App() {
                   e.preventDefault();
                   navigateHome('top');
                 }}
-                className="font-display text-xl font-bold tracking-[-0.03em] text-white"
+                aria-label="PulseTech — home"
+                className="inline-flex items-center rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#60A5FA]"
               >
-                PulseTech
+                <Logo tone="light" markClassName="h-8 w-8" wordmarkClassName="text-xl" />
               </a>
               <p className="mt-3 text-sm text-[#8E97A8] max-w-sm leading-relaxed">
                 Curated everyday consumer electronics benchmarked for Tunisia, with transparent DT pricing and Cash on Delivery.

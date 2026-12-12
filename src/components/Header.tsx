@@ -1,4 +1,5 @@
 import { ShoppingBag } from 'lucide-react';
+import { Logo } from './Logo';
 
 interface HeaderProps {
   cartCount: number;
@@ -20,9 +21,10 @@ export function Header({
             e.preventDefault();
             onNavigateHome('top');
           }}
-          className="font-display text-[1.35rem] font-bold tracking-[-0.03em] text-[#0F1115] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2563EB] rounded-sm"
+          aria-label="PulseTech — home"
+          className="inline-flex items-center shrink-0 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2563EB]"
         >
-          PulseTech
+          <Logo markClassName="h-8 w-8" />
         </a>
 
         <nav
