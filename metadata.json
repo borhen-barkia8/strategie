@@ -1,0 +1,6 @@
+{
+  "name": "PulseTech",
+  "description": "Simple online tech storefront in Tunisia featuring gaming controllers, smartwatches, and wireless earbuds priced in DT with Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
